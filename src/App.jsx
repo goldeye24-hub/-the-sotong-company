@@ -152,53 +152,59 @@ export default function DeosotongCompanyHomepage() {
   const targets = ["기업", "공공기관", "학교", "복지기관", "단체", "공동체"];
   const partnerGroups = [
     "SK주식회사 C&C",
+    "HD건설기계",
     "현대제철",
     "한국전력공사",
     "롯데쇼핑",
-    "농림축산식품부",
-    "보건복지부",
-    "DB하이텍",
     "하이브(HYBE)",
+    "보건복지부",
+    "농림축산식품부",
+    "국민건강보험공단",
     "한국항공우주산업(KAI)",
+    "DB하이텍",
     "램리서치",
     "포스코에너지",
-    "국민건강보험공단",
-    "산림청",
-    "주택도시보증공사(HUG)",
     "국방과학연구소",
+    "주택도시보증공사(HUG)",
     "롯데카드",
     "동국제강",
+    "한국인삼공사",
+    "hy(한국야쿠르트)",
+    "메트라이프",
+    "롯데호텔 부산",
     "한국남동발전",
     "베올리아워터코리아",
-    "메트라이프",
-    "한국인삼공사",
-    "서울주택도시공사(SH)",
-    "한국환경공단",
+    "티씨케이(TCK)",
+    "해성디에스",
     "한국산업안전보건공단",
+    "한국환경공단",
     "한국부동산원",
     "한국지능정보사회진흥원",
     "한국표준과학연구원",
+    "산림청",
+    "한국무역협회",
+    "서울주택도시공사(SH)",
+    "서울시설공단",
     "주택관리공단",
     "한전산업개발",
-    "hy(한국야쿠르트)",
-    "티씨케이(TCK)",
-    "해성디에스",
     "부산시청",
     "제주도청",
-    "부산광역시교육청",
+    "군포시청",
     "서울시인재개발원",
-    "울산과학기술원(UNIST)",
-    "경북대학교",
-    "부산교통공사",
+    "부산광역시교육청",
+    "부산지방검찰청",
+    "대구경찰청",
     "남해지방해양경찰청",
+    "부산교통공사",
     "부산환경공단",
-    "정선군청",
     "국립농산물품질관리원",
     "한국소비자원",
+    "울산과학기술원(UNIST)",
+    "부산대학교",
+    "경북대학교",
     "롯데월드 어드벤처 부산",
     "부산영상위원회",
-    "한국무역협회",
-    "부산대학교",
+    "정선군청",
   ];
 
   const handleChange = (key, value) => {
@@ -548,15 +554,7 @@ export default function DeosotongCompanyHomepage() {
 
         <section className="mx-auto max-w-7xl px-4 py-5 sm:px-6 lg:px-10 lg:py-6">
           <div className="rounded-[32px] border border-slate-200 bg-[linear-gradient(180deg,#ffffff_0%,#fbfdff_100%)] px-8 py-10 shadow-sm">
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-              <div>
-                <div className="text-sm font-semibold text-slate-500">출강 분야 및 협업 대상</div>
-                <h3 className="mt-2 text-2xl font-bold tracking-tight">주요 교육실적</h3>
-              </div>
-              <p className="max-w-md text-sm leading-6 text-slate-600">
-                기업교육, 공공기관교육, 학교 및 복지기관 교육까지 현장에 맞는 방식으로 설계합니다.
-              </p>
-            </div>
+            <h3 className="text-2xl font-bold tracking-tight">함께한 기업 및 기관</h3>
             <div className="mt-5 grid grid-cols-2 gap-x-3 gap-y-2 sm:grid-cols-3 lg:mt-6 lg:grid-cols-6">
               {partnerGroups.map((item) => (
                 <div
